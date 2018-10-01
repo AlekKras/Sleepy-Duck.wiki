@@ -1,4 +1,4 @@
-# <img src="art/logo.png">  Sleepy Duck  <img src="art/logo.png">
+# <img src="https://media.giphy.com/media/vJRMuf14ygIec/giphy.gif">  Sleepy Duck  <img src="https://media.giphy.com/media/vJRMuf14ygIec/giphy.gifg">
 
 
 It's an open source project created for performing vulnerability assessments automatically.
